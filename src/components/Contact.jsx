@@ -1,5 +1,5 @@
 import React from "react";
-import { Mail, Phone, MapPin, Globe2, Send, CheckCircle2 } from "lucide-react";
+import { Mail, MapPin, Globe2, Send, CheckCircle2 } from "lucide-react";
 import { siteConfig } from "../config.js";
 
 const isSet = v => v && !v.startsWith("REPLACE_");
@@ -69,7 +69,6 @@ export default function Contact() {
           <p>Tell us about your requirements. We'll reply within one business day to explore how our India-based team can support your delivery goals.</p>
           <ul className="contact-list">
             <li><Mail size={18} /><span>{isSet(siteConfig.businessEmail) ? <a href={`mailto:${siteConfig.businessEmail}`}>{siteConfig.businessEmail}</a> : "[Business Email]"}</span></li>
-            <li><Phone size={18} /><span>{isSet(siteConfig.businessPhone) ? <a href={`tel:${siteConfig.businessPhone.replace(/\s/g, "")}`}>{siteConfig.businessPhone}</a> : "[Business Phone]"}</span></li>
             <li><MapPin size={18} /><span>Hyderabad, Telangana, India</span></li>
             <li><Globe2 size={18} /><span>Serving the United States &amp; global clients</span></li>
           </ul>

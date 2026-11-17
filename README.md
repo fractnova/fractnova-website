@@ -3,7 +3,7 @@
 Responsive one-page React + Vite website with charcoal/off-white styling, mobile navigation, Java services, offshore delivery model, company overview, and project enquiry CTA. The copy explicitly positions Fractnova as India-based and serving US/global clients; it does not claim a US branch.
 
 ## Required before launch
-1. Edit `src/config.js` and replace `REPLACE_WITH_OFFICIAL_BUSINESS_EMAIL`, `REPLACE_WITH_OFFICIAL_BUSINESS_PHONE` and `https://YOUR-DOMAIN.example`.
+1. Edit `src/config.js` and confirm the business email and replace `https://YOUR-DOMAIN.example`.
 2. Replace the placeholder domain in `index.html`, `public/robots.txt`, and `public/sitemap.xml`.
 3. Add a real `public/og-image.jpg` social sharing image or update/remove that metadata.
 4. The hero photo is local (`public/images/team.jpg`, cropped from a phone photo — replace with the original high-resolution file if available). The delivery-model photo loads from Unsplash; confirm licensing or replace it.
