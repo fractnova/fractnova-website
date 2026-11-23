@@ -1,5 +1,5 @@
 import React from "react";
-import { Mail, MapPin, Globe2, Send, CheckCircle2 } from "lucide-react";
+import { Mail, Phone, MapPin, Globe2, Send, CheckCircle2 } from "lucide-react";
 import { siteConfig } from "../config.js";
 
 const isSet = v => v && !v.startsWith("REPLACE_");
@@ -65,12 +65,13 @@ export default function Contact() {
       <div className="container contact-layout">
         <div className="contact-copy" data-reveal>
           <div className="eyebrow">Let's build together</div>
-          <h2>Need Java engineering capacity for your <em>next project?</em></h2>
+          <h2>Need engineering capacity for your <em>next project?</em></h2>
           <p>Tell us about your requirements. We'll reply within one business day to explore how our India-based team can support your delivery goals.</p>
           <ul className="contact-list">
             <li><Mail size={18} /><span>{isSet(siteConfig.businessEmail) ? <a href={`mailto:${siteConfig.businessEmail}`}>{siteConfig.businessEmail}</a> : "[Business Email]"}</span></li>
+            <li><Phone size={18} /><span><a href={`tel:${siteConfig.businessPhone.replace(/\s/g, "")}`}>{siteConfig.businessPhone}</a></span></li>
             <li><MapPin size={18} /><span>Hyderabad, Telangana, India</span></li>
-            <li><Globe2 size={18} /><span>Serving the United States &amp; global clients</span></li>
+            <li><Globe2 size={18} /><span>Serving clients across the globe</span></li>
           </ul>
         </div>
 
@@ -94,8 +95,8 @@ export default function Contact() {
                   <span>Service of interest</span>
                   <select name="service" value={form.service} onChange={update}>
                     <option value="">Select a service</option>
-                    <option>Java Backend Development</option>
-                    <option>Offshore Java Engineering Team</option>
+                    <option>Custom Software Development</option>
+                    <option>Dedicated Engineering Team</option>
                     <option>IT Consulting &amp; Engineering</option>
                     <option>Application Support</option>
                     <option>Not sure yet</option>

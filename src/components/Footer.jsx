@@ -10,7 +10,7 @@ export default function Footer() {
         <div className="footer-top">
           <div className="footer-about">
             <Brand className="footer-brand" />
-            <p>Java engineering and offshore software support from India, for US and global clients.</p>
+            <p>Software engineering and IT consulting from India, for clients across the globe.</p>
           </div>
           <div>
             <h4>Company</h4>
