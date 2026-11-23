@@ -10,7 +10,7 @@ export default function Approach() {
           light
           eyebrow="How we work"
           title={<>A practical, collaborative<br /><em>offshore model.</em></>}
-          intro="Our India-based engineers work with US client teams through an agreed delivery process, communication cadence, and quality expectations."
+          intro="Our India-based engineers work with client teams around the world through an agreed delivery process, communication cadence, and quality expectations."
         />
         <ol className="timeline">
           {steps.map(({ icon: Icon, title, text }, i) => (
