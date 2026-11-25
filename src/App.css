@@ -285,6 +285,8 @@ h2 em, h1 em { font-style: normal; color: var(--accent-strong); }
 @media (max-width: 960px) {
   :root { --header-h: 68px; }
   .menu-toggle { display: block; }
+  /* backdrop-filter makes the header the containing block for the fixed nav, clipping it to the header bar */
+  .header { background: var(--paper); backdrop-filter: none; -webkit-backdrop-filter: none; }
   .nav { position: fixed; top: var(--header-h); left: 0; right: 0; bottom: 0; flex-direction: column; align-items: stretch; gap: 4px; padding: 24px; background: var(--paper); font-size: 20px; opacity: 0; visibility: hidden; transform: translateY(-8px); transition: opacity .25s, transform .25s var(--ease), visibility .25s; }
   .nav-open { opacity: 1; visibility: visible; transform: none; }
   .nav > a:not(.nav-cta) { padding: 14px 12px; border-radius: 10px; }
