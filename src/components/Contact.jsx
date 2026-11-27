@@ -32,7 +32,7 @@ export default function Contact() {
         const res = await fetch(siteConfig.formEndpoint, {
           method: "POST",
           headers: { "Content-Type": "application/json", Accept: "application/json" },
-          body: JSON.stringify(form)
+          body: JSON.stringify({ ...form, _subject: `New enquiry from ${form.name}`, _template: "table", _captcha: "false" })
         });
         if (!res.ok) throw new Error(res.statusText);
         setStatus("sent");

@@ -9,7 +9,7 @@ export default function Hero() {
         <div className="hero-copy">
           <div className="pill"><span className="status-dot"></span> India-based software engineering for clients worldwide</div>
           <h1>Expert software engineers,<br /><em>working as part of your team.</em></h1>
-          <p className="hero-lede">We help businesses around the world extend their engineering capacity with skilled professionals in India — across Java, .NET, Python, JavaScript, cloud, and more — supporting development, application maintenance, and long-term software delivery.</p>
+          <p className="hero-lede">We help businesses around the world extend their engineering capacity with skilled professionals in India — across Java, .NET, Python, JavaScript, Cloud, and more — supporting development, application maintenance, and long-term software delivery.</p>
           <div className="hero-actions">
             <a className="button button-accent" href="#contact">Discuss your project <ArrowUpRight size={18} /></a>
             <a className="text-link" href="#services">Explore our services <MoveRight size={18} /></a>
