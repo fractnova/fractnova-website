@@ -87,7 +87,7 @@ export default function Contact() {
             <form onSubmit={submit} noValidate>
               <div className="form-row">
                 {field("name", "Full name *", { autoComplete: "name", placeholder: "Jane Smith" })}
-                {field("email", "Work email *", { type: "email", autoComplete: "email", placeholder: "jane@company.com" })}
+                {field("email", "Work email *", { type: "email", autoComplete: "email", placeholder: "fractnova@company.com" })}
               </div>
               <div className="form-row">
                 {field("company", "Company", { autoComplete: "organization", placeholder: "Company name" })}
